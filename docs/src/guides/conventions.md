@@ -70,7 +70,7 @@ package uses this value. MetricsRel.jl skips such an objective instead.
 | Topic | This package | MetricsRel.jl (MAMBO) |
 | --- | --- | --- |
 | Covering | weak dominance by default, as in [Zitzler1999Evolutionary](@cite) (Def. 9); `StrictDominance()` available | strict dominance |
-| Γ, Δ outside `[ideal, nadir]` | clipped | literal formula (Δ can be negative) |
+| Γ, Δ outside `[ideal, nadir]` | clipped | literal formula |
 | Δ with a collapsed objective | ``Δ_j = 1`` | objective skipped |
 | Non-dominated filter with tolerance | a point is kept when no other point dominates it | sequential archive |
 | Hypervolume | exact, own implementation | Metaheuristics.jl |
