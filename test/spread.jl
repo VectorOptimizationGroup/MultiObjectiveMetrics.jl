@@ -38,8 +38,8 @@
         @test delta_spread(B, R[1:2]) == delta_spread(B, [0.0, 0.5], [0.5, 1.0])
     end
 
-    @testset "points beyond the extremes are clipped (DEC-001)" begin
-        # INV-001: every point of A is dominated by R, one lies far beyond the nadir.
+    @testset "points beyond the extremes are clipped" begin
+        # Every point of A is dominated by R, one lies far beyond the nadir.
         A = [[0.6, 1.2], [1.2, 0.6], [3.0, 0.1]]
         # Clipped objective 1: 0.6, 1, 1 → Γ1 = 0.6, Δ1 = (0.6 + 0 + 0.4) / 1.
         # Clipped objective 2: 0.1, 0.6, 1 → Γ2 = 0.5, Δ2 = (0.1 + 0 + 0.1) / 1.
@@ -65,7 +65,7 @@
         @test gamma_spread([[0.5, 0.5]], R) == Inf
         @test delta_spread([[0.5, 0.5]], R) == Inf
 
-        # All points coincide in an objective: Δ_j = 1 (DEC-001).
+        # All points coincide in an objective: Δ_j = 1.
         @test delta_spread([[0.5, 0.5], [0.5, 0.5]], R) == 1.0
         @test gamma_spread([[0.5, 0.5], [0.5, 0.5]], R) == 0.5
 

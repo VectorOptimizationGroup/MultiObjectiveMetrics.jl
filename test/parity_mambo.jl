@@ -5,7 +5,7 @@
 #
 # - Covering: MAMBO counts strict dominance; the package default is weak
 #   dominance (Zitzler 1999, Def. 9). With StrictDominance() they must agree.
-# - Γ and Δ: the package clips the front to [ideal, nadir] (DEC-001 #1);
+# - Γ and Δ: the package clips the front to [ideal, nadir];
 #   values are compared with MAMBO applied to the clipped front, which equals
 #   MAMBO itself when the front lies inside the box.
 # - Δ: MAMBO skips an objective whose mean gap is zero; the package follows

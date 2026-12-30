@@ -164,7 +164,7 @@ hv_B = 0.38016528925619847
 ideal = [0.0, 0.0]
 nadir = [1.0, 1.0]
 name = "beyond_nadir"
-note = "Gamma/Delta of the package equal MAMBO on the front clipped to [ideal, nadir] (DEC-001 #1)"
+note = "Gamma/Delta of the package equal MAMBO on the front clipped to [ideal, nadir]"
 purity_A = 0.0
 purity_B = 1.0
 [[cases]]
@@ -236,7 +236,7 @@ hv_B = 0.3102930127723516
 ideal = [0.0, 0.0, 0.0]
 nadir = [1.0, 1.0, 1.0]
 name = "collapsed_objective"
-note = "MAMBO skips objectives with zero mean gap; the package uses Delta_j = 1 (DEC-001 #2)"
+note = "MAMBO skips objectives with zero mean gap; the package uses Delta_j = 1"
 purity_A = 1.0
 purity_B = 1.0
 [[cases]]
@@ -314,7 +314,7 @@ purity_B = 0.5
 
 [provenance]
 date = "2026-11-10"
-generator = "MultiObjectiveMetrics.jl/ResearchMemory/80-sources/mambo-parity/generate.jl (not distributed)"
+generator = "own script (not distributed)"
 julia_version = "1.12.1"
 mambo_commit = "37941ad"
 mambo_file = "metrics/src/MetricsRel.jl"
